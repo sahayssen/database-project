@@ -28,7 +28,7 @@
 <DatabaseHeader
   headline="Tainted Home Tracker"
   description="The Bronx buildings with the most lead paint violations"
-  byline="NYCity News Service"
+  byline="Sophie Hayssen"
   date="March 2026"
 >
    <div class="search-wrapper">
